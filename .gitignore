@@ -1,0 +1,5 @@
+tidal_session.json
+.env
+__pycache__/
+*.egg-info/
+build/
